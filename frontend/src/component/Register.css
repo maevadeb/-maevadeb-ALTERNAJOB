@@ -1,0 +1,118 @@
+.pager {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+
+  color: #9e9e9e;
+  min-height: 100vh;
+  padding: 24px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 80px; 
+  overflow-y: auto; 
+}
+
+header h1 {
+  margin: 0 0 6px 0;
+  font-size: 28px;
+}
+
+.subtitle {
+  margin: 0;
+  color: #94a3b8;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+
+.boxform {
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  padding: 40px;
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: center;
+  align-items: center;
+  justify-content: center;  
+}
+
+.form-group {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  justify-content: space-between;
+}
+
+a {
+  color: #9e9e9e;
+}
+
+a:visited {
+  color: #9e9e9e;
+}
+
+.form-group input,
+.form-group select {
+  flex: none;
+  padding: 10px;
+  border: 1px solid #000000;  
+  border-radius: 6px;
+  font-size: 14px;
+  width: 10%;
+}
+
+.form-group p {
+  margin: 10;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.desc {
+  margin: 0;
+  color: #cbd5e1;
+}
+
+
+
+.btn {
+  align-self: start;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #1f2937;
+  background: #06b6d4;
+  color: #fff;
+  cursor: pointer;
+}
+
+.btn2 {
+  align-self: start;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #1f2937;
+  background: #06b6d4;
+  color: #fff;
+  cursor: pointer;
+  margin-left: 16px;
+}
+
+.btn:hover {
+  background: #0891b2;
+}
+
+.footer {
+  opacity: 0.7;
+  margin-top: 24px;
+  text-align: center;
+}
